@@ -1,16 +1,16 @@
-# What's New in 1.12.11
+# What's New in 1.12.13
 
 This release brings together the features and fixes added since 1.12.0. It focuses on distance and tele-protection, a new COMTRADE viewer, and a redesigned System Configurator with projects, a Connections diagram, and project-wide validation. Availability of protection settings and signals depends on the relay model and firmware.
 
-> All screenshots were taken from build 1.12.11. Click any image to open it at full size.
+> All screenshots were taken from build 1.12.13. Click any image to open it at full size.
 
-<!-- Reviewed source range: Pishtaz211 v1.12.0..bca7044c1 (version 1.12.11). -->
+<!-- Reviewed source range: Pishtaz211 v1.12.0..bca7044c1 (version 1.12.13). -->
 
 ---
 
 ## 🧭 Guided Tour
 
-[![Guided Tour highlighting the Connect to a Relay area of the Home page](../../images/release-notes/v1.12.11/guided-tour.jpg)](../../images/release-notes/v1.12.11/guided-tour.jpg)
+[![Guided Tour highlighting the Connect to a Relay area of the Home page](../../images/release-notes/v1.12.13/guided-tour.jpg)](../../images/release-notes/v1.12.13/guided-tour.jpg)
 
 *The Guided Tour points at each part of the window and explains what it does.*
 
@@ -22,11 +22,11 @@ This release brings together the features and fixes added since 1.12.0. It focus
 
 ## 📈 Distance Characteristics and Settings
 
-[![All Functions Chart with the forward and reverse directional lines drawn on the R/X plane](../../images/release-notes/v1.12.11/distance-directional-lines.jpg)](../../images/release-notes/v1.12.11/distance-directional-lines.jpg)
+[![All Functions Chart with the forward and reverse directional lines drawn on the R/X plane](../../images/release-notes/v1.12.13/distance-directional-lines.jpg)](../../images/release-notes/v1.12.13/distance-directional-lines.jpg)
 
 *The All Functions Chart now draws the forward and reverse directional lines.*
 
-[![Active Functions listing every enabled Distance function](../../images/release-notes/v1.12.11/active-functions.jpg)](../../images/release-notes/v1.12.11/active-functions.jpg)
+[![Active Functions listing every enabled Distance function](../../images/release-notes/v1.12.13/active-functions.jpg)](../../images/release-notes/v1.12.13/active-functions.jpg)
 
 *Active Functions now lists every Distance function.*
 
@@ -44,7 +44,7 @@ This release brings together the features and fixes added since 1.12.0. It focus
 
 ## 📡 Tele-Protection Signals
 
-[![Signal Type 1 switched to Blocking after choosing the Blocking pilot scheme](../../images/release-notes/v1.12.11/pilot-signal-types.jpg)](../../images/release-notes/v1.12.11/pilot-signal-types.jpg)
+[![Signal Type 1 switched to Blocking after choosing the Blocking pilot scheme](../../images/release-notes/v1.12.13/pilot-signal-types.jpg)](../../images/release-notes/v1.12.13/pilot-signal-types.jpg)
 
 *After the Blocking scheme was selected, the enabled pilot signal changed to Blocking.*
 
@@ -65,11 +65,11 @@ This release brings together the features and fixes added since 1.12.0. It focus
 
 ## 📊 New COMTRADE Viewer
 
-[![New COMTRADE viewer showing phase voltages with the trigger marker and cursors](../../images/release-notes/v1.12.11/comtrade-time.jpg)](../../images/release-notes/v1.12.11/comtrade-time.jpg)
+[![New COMTRADE viewer showing phase voltages with the trigger marker and cursors](../../images/release-notes/v1.12.13/comtrade-time.jpg)](../../images/release-notes/v1.12.13/comtrade-time.jpg)
 
 *A PSD83 Zone 2 trip record opened in the new viewer.*
 
-[![R-X view with the record's distance zones drawn beneath the impedance trajectory](../../images/release-notes/v1.12.11/comtrade-rx.jpg)](../../images/release-notes/v1.12.11/comtrade-rx.jpg)
+[![R-X view with the record's distance zones drawn beneath the impedance trajectory](../../images/release-notes/v1.12.13/comtrade-rx.jpg)](../../images/release-notes/v1.12.13/comtrade-rx.jpg)
 
 *The R-X view draws the distance zones that were active when the fault was recorded.*
 
@@ -85,7 +85,7 @@ This release brings together the features and fixes added since 1.12.0. It focus
 
 ## 🧾 Fault Recorder Trigger Matrix
 
-[![Recorder Trigger matrix with four protection signals set to start a fault record](../../images/release-notes/v1.12.11/recorder-trigger.jpg)](../../images/release-notes/v1.12.11/recorder-trigger.jpg)
+[![Recorder Trigger matrix with four protection signals set to start a fault record](../../images/release-notes/v1.12.13/recorder-trigger.jpg)](../../images/release-notes/v1.12.13/recorder-trigger.jpg)
 
 *Choose which signals start a fault record.*
 
@@ -96,7 +96,7 @@ This release brings together the features and fixes added since 1.12.0. It focus
 
 ## 🗂️ System Configurator Projects
 
-[![System Configurator File menu with New Project, Open Project, Open Recent, Save and Save As](../../images/release-notes/v1.12.11/sc-file-menu.jpg)](../../images/release-notes/v1.12.11/sc-file-menu.jpg)
+[![System Configurator File menu with New Project, Open Project, Open Recent, Save and Save As](../../images/release-notes/v1.12.13/sc-file-menu.jpg)](../../images/release-notes/v1.12.13/sc-file-menu.jpg)
 
 *A project is saved as a single SCD file.*
 
@@ -109,7 +109,7 @@ This release brings together the features and fixes added since 1.12.0. It focus
 
 ## 🔗 Connections Diagram
 
-[![Connections diagram with relay cards and a selected wire bundle](../../images/release-notes/v1.12.11/sc-connections.jpg)](../../images/release-notes/v1.12.11/sc-connections.jpg)
+[![Connections diagram with relay cards and a selected wire bundle](../../images/release-notes/v1.12.13/sc-connections.jpg)](../../images/release-notes/v1.12.13/sc-connections.jpg)
 
 *Relays as cards, GOOSE wiring as bundles, and the selected bundle's route in Properties.*
 
@@ -121,7 +121,7 @@ This release brings together the features and fixes added since 1.12.0. It focus
 
 ## 📨 GOOSE Subscriptions Overview
 
-[![GOOSE Subscriptions page with totals, coverage, and rows grouped by publisher](../../images/release-notes/v1.12.11/sc-subs.jpg)](../../images/release-notes/v1.12.11/sc-subs.jpg)
+[![GOOSE Subscriptions page with totals, coverage, and rows grouped by publisher](../../images/release-notes/v1.12.13/sc-subs.jpg)](../../images/release-notes/v1.12.13/sc-subs.jpg)
 
 *Every published point and which inputs on other relays receive it.*
 
@@ -133,11 +133,11 @@ This release brings together the features and fixes added since 1.12.0. It focus
 
 ## ✅ Project Validation and Network Check
 
-[![Validation page with error, warning, and note counts and one-click fixes](../../images/release-notes/v1.12.11/sc-valid.jpg)](../../images/release-notes/v1.12.11/sc-valid.jpg)
+[![Validation page with error, warning, and note counts and one-click fixes](../../images/release-notes/v1.12.13/sc-valid.jpg)](../../images/release-notes/v1.12.13/sc-valid.jpg)
 
 *Validation lists problems across the whole project, each with a quick fix where one exists.*
 
-[![Subnet page with IP columns and the Network Check panel offering a fix](../../images/release-notes/v1.12.11/sc-subnet.jpg)](../../images/release-notes/v1.12.11/sc-subnet.jpg)
+[![Subnet page with IP columns and the Network Check panel offering a fix](../../images/release-notes/v1.12.13/sc-subnet.jpg)](../../images/release-notes/v1.12.13/sc-subnet.jpg)
 
 *The Subnet page checks the network and suggests fixes.*
 
@@ -150,7 +150,7 @@ This release brings together the features and fixes added since 1.12.0. It focus
 
 ## 🔐 Certificate Management
 
-[![Certificates page with certificate slots, enrollment buttons, and trust anchors](../../images/release-notes/v1.12.11/sc-certs.jpg)](../../images/release-notes/v1.12.11/sc-certs.jpg)
+[![Certificates page with certificate slots, enrollment buttons, and trust anchors](../../images/release-notes/v1.12.13/sc-certs.jpg)](../../images/release-notes/v1.12.13/sc-certs.jpg)
 
 *Manage a relay's IEC 61850 TLS certificates on one page.*
 
