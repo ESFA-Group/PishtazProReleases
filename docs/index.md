@@ -2,6 +2,7 @@
 
 ### Release Notes
 
+- [v1.12.21](/PishtazProReleases/release-notes/v1.12.21/readme.html)
 - [v1.12.13](/PishtazProReleases/release-notes/v1.12.13/readme.html)
 - [v1.12.0](/PishtazProReleases/release-notes/v1.12.0/readme.html)
 - [v1.11.13](/PishtazProReleases/release-notes/v1.11.13/readme.html)
