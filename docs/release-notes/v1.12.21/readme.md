@@ -2,11 +2,17 @@
 
 This release brings together the features and fixes added since 1.12.13. It adds the user manual inside the app, a redesigned Logic Editor, relay locking in the System Configurator, and STUB protection for distance relays. Availability of protection settings and signals depends on the relay model and firmware.
 
+> Screenshots are from PISHTAZ Pro 1.12.21. Fault records use demo data. Click any image to open it at full size.
+
 <!-- Reviewed source range: Pishtaz211 bca7044c1..f5045fd03 (version 1.12.21). -->
 
 ---
 
 ## 📖 User Manual Inside the App
+
+[![User Manual pane beside the Auto Reclose settings](../../images/release-notes/v1.12.21/manual.jpg)](../../images/release-notes/v1.12.21/manual.jpg)
+
+*The manual follows the selected page, so you can read the Auto Reclose section alongside its settings.*
 
 - The user manual now opens in a pane beside the page you are working on. Open it with **F1**, the **?** button on the status bar, **Help > User Manual**, or a page's **Test Guide** button.
 - The pane follows you: when you select another page, it moves to that page's section of the manual. Pages the manual does not cover say so, instead of showing the previous page's section.
@@ -19,6 +25,10 @@ This release brings together the features and fixes added since 1.12.13. It adds
 ----------------------
 
 ## 🧩 Redesigned Logic Editor
+
+[![Logic Editor with the Blocks library, diagram, minimap and Properties panel](../../images/release-notes/v1.12.21/logic.jpg)](../../images/release-notes/v1.12.21/logic.jpg)
+
+*Use the minimap to move around a diagram. The orange frame marks the area currently in view.*
 
 - The Logic Editor has a new layout: the **Blocks** library on the left, the canvas in the middle with **Problems** and **Simulation** tabs below it, and the **Properties** panel on the right.
 - **Blocks** lists every block, grouped, with its symbol and a short description. Search it (for example "delay", "and", or ">"), then click a block to add it at the centre of the canvas, or drag it to where you want it.
@@ -42,6 +52,10 @@ This release brings together the features and fixes added since 1.12.13. It adds
 
 ## 🔒 Relay Locking in the System Configurator
 
+[![Locked By column on the Devices page in System Configurator](../../images/release-notes/v1.12.21/locking.jpg)](../../images/release-notes/v1.12.21/locking.jpg)
+
+*The Locked By column appears between Firmware and Message on the Devices page.*
+
 - The System Configurator now locks a relay while an engineer works on it, so only one engineer at a time can change it. Everyone can still read it. This needs communication-module firmware that supports the session lock.
 - Reading a relay takes its lock when it is free. If someone else holds it, the read still happens, and a write is stopped with their name, address, and how long they have held the lock.
 - The new **Locked By** column on the Devices page shows **You**, the engineer who holds the lock, or **Not supported** for firmware without a session lock. Right-click a relay for **Release Lock**, or **Take Over…** to take the lock from someone else after confirming.
@@ -52,6 +66,10 @@ This release brings together the features and fixes added since 1.12.13. It adds
 ----------------------
 
 ## 🛡️ STUB Protection for Distance Relays
+
+[![STUB Protection settings for a PSD83 distance relay](../../images/release-notes/v1.12.21/stub.jpg)](../../images/release-notes/v1.12.21/stub.jpg)
+
+*Expand Phase Stage to see the pickup current and delay for each protection group.*
 
 - A new **Distance > STUB Protection** page (50STUB) sets end-fault protection: function status, release source (CB auxiliary contact or line isolator input), the isolator-open and block inputs, and the phase and earth stages with their pickup and delay. It is available from relay firmware 1.4.0.
 - New setting files start with the function off and with 1.5 pu / 1500 ms for the phase stage and 0.3 pu / 1500 ms for the earth stage.
@@ -68,6 +86,10 @@ This release brings together the features and fixes added since 1.12.13. It adds
 ----------------------
 
 ## 🧾 Fault Records
+
+[![Disturbance Recorder with Show Detail Lines selected](../../images/release-notes/v1.12.21/faults.jpg)](../../images/release-notes/v1.12.21/faults.jpg)
+
+*Show Detail Lines displays the additional LCD text beneath each fault in the list.*
 
 - The Disturbance Recorder list and Fault Logs now show the second and third lines of each record, as the relay shows them on its LCD, with details such as magnitudes and trip and CB times. **Show Detail Lines** hides them. They are included in searches while shown, and printed in the PDF report. Records from older firmware look the same as before.
 - Active Group, Fault Duration, and CB Operation Time are now shown in the title of the **Fault** panel, instead of in the measurements table.
